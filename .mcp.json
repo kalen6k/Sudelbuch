@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ollama-vision": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/Users/kalen/Projects/Sudelbuch/tools/ollama-vision-server.mjs"
+      ],
+      "env": {}
+    }
+  }
+}

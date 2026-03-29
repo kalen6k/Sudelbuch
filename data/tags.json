@@ -1,0 +1,11 @@
+{
+  "equation": "Core equation \u2014 you need to write it from memory",
+  "derivation": "How one result follows from another",
+  "historical": "Why/when this was discovered, what experiments led here",
+  "epistemology": "How we know what we know, what counts as measurement",
+  "peculiarity": "Edge cases, surprising results, things that seem wrong but aren't",
+  "units": "Why constants and units are what they are",
+  "analogy": "When different domains share the same math",
+  "model": "Physical pictures, approximations, when they're valid",
+  "boundary": "When does this break down, what regime are we in"
+}

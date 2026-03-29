@@ -1,0 +1,1328 @@
+{
+  "11": [
+    {
+      "y": 590,
+      "y2": 1360,
+      "x": 125,
+      "x2": 1135,
+      "color": "#9b7aff25",
+      "card_id": "four_miracles",
+      "label": "\u00a71.1.1"
+    }
+  ],
+  "15": [
+    {
+      "y": 859,
+      "y2": 1109,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "lorentz_force",
+      "label": "(1.2.1)"
+    }
+  ],
+  "18": [
+    {
+      "y": 146,
+      "y2": 386,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "gauss_law",
+      "label": "(1.3.1)"
+    },
+    {
+      "y": 157,
+      "y2": 533,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "gauss_law",
+      "label": "(1.3.1)"
+    },
+    {
+      "y": 1062,
+      "y2": 1320,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "gauss_law",
+      "label": "(1.3.1)"
+    },
+    {
+      "y": 1279,
+      "y2": 1575,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "gauss_law",
+      "label": "(1.3.1)"
+    },
+    {
+      "y": 1218,
+      "y2": 1575,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "coulomb_field",
+      "label": "(1.3.5)"
+    }
+  ],
+  "19": [
+    {
+      "y": 420,
+      "y2": 621,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "line_charge_field",
+      "label": "(1.3.9)"
+    },
+    {
+      "y": 423,
+      "y2": 681,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "line_charge_field",
+      "label": "(1.3.9)"
+    },
+    {
+      "y": 873,
+      "y2": 1139,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "line_charge_field",
+      "label": "(1.3.9)"
+    },
+    {
+      "y": 762,
+      "y2": 994,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "potential_gradient",
+      "label": "(1.3.10\u201311)"
+    }
+  ],
+  "21": [
+    {
+      "y": 281,
+      "y2": 652,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "ampere_law_static",
+      "label": "(1.4.1)"
+    },
+    {
+      "y": 738,
+      "y2": 1050,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "ampere_law_static",
+      "label": "(1.4.1)"
+    },
+    {
+      "y": 1198,
+      "y2": 1404,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "wire_h_field",
+      "label": "(1.4.3)"
+    }
+  ],
+  "22": [
+    {
+      "y": 151,
+      "y2": 351,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "wire_h_field",
+      "label": "(1.4.3)"
+    },
+    {
+      "y": 793,
+      "y2": 1133,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "biot_savart",
+      "label": "(1.4.6)"
+    },
+    {
+      "y": 1067,
+      "y2": 1283,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "biot_savart",
+      "label": "(1.4.6)"
+    }
+  ],
+  "24": [
+    {
+      "y": 559,
+      "y2": 767,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "maxwell_eqs",
+      "label": "(2.1.5\u20138)"
+    }
+  ],
+  "25": [
+    {
+      "y": 152,
+      "y2": 319,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "constitutive",
+      "label": "(2.1.15\u201317)"
+    },
+    {
+      "y": 993,
+      "y2": 1206,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "charge_conservation",
+      "label": "(2.1.19)"
+    }
+  ],
+  "26": [
+    {
+      "y": 640,
+      "y2": 923,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "charge_conservation",
+      "label": "(2.1.19)"
+    },
+    {
+      "y": 775,
+      "y2": 1149,
+      "x": 0,
+      "x2": 1275,
+      "color": "#9b7aff30",
+      "card_id": "c_maxwell_triumph",
+      "label": "\u00a72.2"
+    }
+  ],
+  "27": [
+    {
+      "y": 476,
+      "y2": 611,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "wave_equation",
+      "label": "(2.2.7, 2.2.11)"
+    },
+    {
+      "y": 587,
+      "y2": 813,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "wave_equation",
+      "label": "(2.2.7, 2.2.11)"
+    },
+    {
+      "y": 782,
+      "y2": 1074,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "wave_equation",
+      "label": "(2.2.7, 2.2.11)"
+    }
+  ],
+  "28": [
+    {
+      "y": 179,
+      "y2": 341,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "wave_equation",
+      "label": "(2.2.7, 2.2.11)"
+    },
+    {
+      "y": 699,
+      "y2": 1020,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "wave_equation",
+      "label": "(2.2.7, 2.2.11)"
+    }
+  ],
+  "29": [
+    {
+      "y": 590,
+      "y2": 990,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "eta0_wave_relation",
+      "label": "(2.2.18\u201319)"
+    },
+    {
+      "y": 1086,
+      "y2": 1387,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_linearity",
+      "label": "\u00a72.3"
+    }
+  ],
+  "30": [
+    {
+      "y": 1235,
+      "y2": 1500,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "wavenumber_relations",
+      "label": "(2.3.3\u20137)"
+    },
+    {
+      "y": 475,
+      "y2": 737,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_linearity",
+      "label": "\u00a72.3"
+    },
+    {
+      "y": 536,
+      "y2": 852,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_linearity",
+      "label": "\u00a72.3"
+    },
+    {
+      "y": 623,
+      "y2": 909,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_linearity",
+      "label": "\u00a72.3"
+    },
+    {
+      "y": 676,
+      "y2": 981,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_linearity",
+      "label": "\u00a72.3"
+    }
+  ],
+  "33": [
+    {
+      "y": 308,
+      "y2": 558,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "maxwell_phasor",
+      "label": "(2.3.16\u201319)"
+    }
+  ],
+  "51": [
+    {
+      "y": 860,
+      "y2": 1169,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "boundary_conditions",
+      "label": "(2.6.4\u201317)"
+    }
+  ],
+  "38": [
+    {
+      "y": 568,
+      "y2": 882,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "divergence_stokes",
+      "label": "(2.4.6, 2.4.11)"
+    }
+  ],
+  "45": [
+    {
+      "y": 183,
+      "y2": 515,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4ade8030",
+      "card_id": "polarization_D",
+      "label": "(2.5.8\u201312)"
+    },
+    {
+      "y": 213,
+      "y2": 547,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4ade8030",
+      "card_id": "polarization_D",
+      "label": "(2.5.8\u201312)"
+    },
+    {
+      "y": 321,
+      "y2": 637,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4ade8030",
+      "card_id": "polarization_D",
+      "label": "(2.5.8\u201312)"
+    },
+    {
+      "y": 1142,
+      "y2": 1575,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4ade8030",
+      "card_id": "polarization_D",
+      "label": "(2.5.8\u201312)"
+    }
+  ],
+  "47": [
+    {
+      "y": 1114,
+      "y2": 1461,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4ade8030",
+      "card_id": "magnetization_B",
+      "label": "(2.5.14)"
+    }
+  ],
+  "188": [
+    {
+      "y": 309,
+      "y2": 656,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "telegrapher_eqs",
+      "label": "(7.1.10\u201311)"
+    },
+    {
+      "y": 624,
+      "y2": 968,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "telegrapher_eqs",
+      "label": "(7.1.10\u201311)"
+    }
+  ],
+  "189": [
+    {
+      "y": 177,
+      "y2": 549,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "tem_general_solution",
+      "label": "(7.1.16, 7.1.18)"
+    },
+    {
+      "y": 268,
+      "y2": 626,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "tem_general_solution",
+      "label": "(7.1.16, 7.1.18)"
+    }
+  ],
+  "190": [
+    {
+      "y": 1277,
+      "y2": 1575,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "z0_characteristic",
+      "label": "(7.1.19)"
+    },
+    {
+      "y": 150,
+      "y2": 351,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "stored_energy",
+      "label": "(7.1.22\u201324)"
+    },
+    {
+      "y": 450,
+      "y2": 696,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "stored_energy",
+      "label": "(7.1.22\u201324)"
+    }
+  ],
+  "208": [
+    {
+      "y": 1043,
+      "y2": 1357,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "impedance_transform",
+      "label": "(7.3.6)"
+    }
+  ],
+  "214": [
+    {
+      "y": 848,
+      "y2": 1180,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "resonant_freq",
+      "label": "(7.4.4\u20135)"
+    }
+  ],
+  "232": [
+    {
+      "y": 622,
+      "y2": 890,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4ade8030",
+      "card_id": "lumped_vs_distributed",
+      "label": "(8.1.13)"
+    },
+    {
+      "y": 1005,
+      "y2": 1325,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "resistive_reflection",
+      "label": "(8.1.14\u201315)"
+    }
+  ],
+  "230": [
+    {
+      "y": 429,
+      "y2": 646,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4ade8030",
+      "card_id": "thevenin_tem",
+      "label": "(8.1.6)"
+    }
+  ],
+  "249": [
+    {
+      "y": 1114,
+      "y2": 1315,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "lossy_tem",
+      "label": "(8.3.5\u20139)"
+    }
+  ],
+  "257": [
+    {
+      "y": 856,
+      "y2": 1184,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "standing_wave",
+      "label": "(9.1.6\u20137)"
+    }
+  ],
+  "265": [
+    {
+      "y": 635,
+      "y2": 1023,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "snell_law",
+      "label": "(9.2.25\u201326)"
+    },
+    {
+      "y": 799,
+      "y2": 1034,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_snell_phase",
+      "label": "\u00a79.2"
+    },
+    {
+      "y": 1003,
+      "y2": 1179,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_snell_phase",
+      "label": "\u00a79.2"
+    },
+    {
+      "y": 1152,
+      "y2": 1444,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_snell_phase",
+      "label": "\u00a79.2"
+    }
+  ],
+  "266": [
+    {
+      "y": 338,
+      "y2": 627,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "fresnel_te",
+      "label": "(9.2.28)"
+    },
+    {
+      "y": 527,
+      "y2": 866,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "fresnel_te",
+      "label": "(9.2.28)"
+    }
+  ],
+  "273": [
+    {
+      "y": 440,
+      "y2": 712,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "skin_depth",
+      "label": "(9.2.47)"
+    }
+  ],
+  "303": [
+    {
+      "y": 601,
+      "y2": 814,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "poisson_integral",
+      "label": "(10.1.12)"
+    },
+    {
+      "y": 611,
+      "y2": 974,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "poisson_integral",
+      "label": "(10.1.12)"
+    }
+  ],
+  "304": [
+    {
+      "y": 607,
+      "y2": 910,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "poisson_integral",
+      "label": "(10.1.12)"
+    },
+    {
+      "y": 152,
+      "y2": 415,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "vector_potential",
+      "label": "(10.1.17, 10.1.21)"
+    },
+    {
+      "y": 152,
+      "y2": 542,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "vector_potential",
+      "label": "(10.1.17, 10.1.21)"
+    }
+  ],
+  "309": [
+    {
+      "y": 351,
+      "y2": 563,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "hertzian_far_field",
+      "label": "(10.2.8\u20139)"
+    },
+    {
+      "y": 600,
+      "y2": 976,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "hertzian_far_field",
+      "label": "(10.2.8\u20139)"
+    }
+  ],
+  "315": [
+    {
+      "y": 265,
+      "y2": 519,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "gain_directivity",
+      "label": "(10.3.1\u20137)"
+    }
+  ],
+  "341": [
+    {
+      "y": 767,
+      "y2": 975,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "aperture_fourier",
+      "label": "(11.1.10)"
+    },
+    {
+      "y": 778,
+      "y2": 1116,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "aperture_fourier",
+      "label": "(11.1.10)"
+    },
+    {
+      "y": 1093,
+      "y2": 1414,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "aperture_fourier",
+      "label": "(11.1.10)"
+    },
+    {
+      "y": 1236,
+      "y2": 1575,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "aperture_fourier",
+      "label": "(11.1.10)"
+    },
+    {
+      "y": 778,
+      "y2": 1033,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_fourier_aperture",
+      "label": "\u00a711.1"
+    },
+    {
+      "y": 778,
+      "y2": 1116,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_fourier_aperture",
+      "label": "\u00a711.1"
+    },
+    {
+      "y": 778,
+      "y2": 1116,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_fourier_aperture",
+      "label": "\u00a711.1"
+    },
+    {
+      "y": 847,
+      "y2": 1116,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_fourier_aperture",
+      "label": "\u00a711.1"
+    },
+    {
+      "y": 1093,
+      "y2": 1414,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_fourier_aperture",
+      "label": "\u00a711.1"
+    }
+  ],
+  "342": [
+    {
+      "y": 196,
+      "y2": 393,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "sinc_pattern",
+      "label": "(11.1.13\u201314)"
+    },
+    {
+      "y": 1040,
+      "y2": 1343,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "aperture_gain",
+      "label": "(11.1.18)"
+    },
+    {
+      "y": 1070,
+      "y2": 1372,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "aperture_gain",
+      "label": "(11.1.18)"
+    },
+    {
+      "y": 578,
+      "y2": 1101,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4a9eff30",
+      "card_id": "circular_beamwidth",
+      "label": "(11.1.17)"
+    }
+  ],
+  "14": [
+    {
+      "y": 616,
+      "y2": 844,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_charge_conservation",
+      "label": "\u00a71.1"
+    },
+    {
+      "y": 631,
+      "y2": 932,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_charge_conservation",
+      "label": "\u00a71.1"
+    },
+    {
+      "y": 816,
+      "y2": 1162,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_ampere_definition",
+      "label": "\u00a71.1"
+    },
+    {
+      "y": 845,
+      "y2": 1162,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_ampere_definition",
+      "label": "\u00a71.1"
+    },
+    {
+      "y": 901,
+      "y2": 1222,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_photon_wave",
+      "label": "\u00a71.1"
+    },
+    {
+      "y": 905,
+      "y2": 1250,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_photon_wave",
+      "label": "\u00a71.1"
+    },
+    {
+      "y": 1048,
+      "y2": 1337,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_photon_wave",
+      "label": "\u00a71.1"
+    },
+    {
+      "y": 1135,
+      "y2": 1394,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_photon_wave",
+      "label": "\u00a71.1"
+    },
+    {
+      "y": 1190,
+      "y2": 1575,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_photon_wave",
+      "label": "\u00a71.1"
+    }
+  ],
+  "16": [
+    {
+      "y": 150,
+      "y2": 354,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_field_measurement",
+      "label": "\u00a71.2"
+    },
+    {
+      "y": 150,
+      "y2": 378,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_field_measurement",
+      "label": "\u00a71.2"
+    },
+    {
+      "y": 857,
+      "y2": 1198,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4ade8030",
+      "card_id": "c_rubber_band",
+      "label": "\u00a71.2"
+    },
+    {
+      "y": 888,
+      "y2": 1271,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4ade8030",
+      "card_id": "c_rubber_band",
+      "label": "\u00a71.2"
+    }
+  ],
+  "17": [
+    {
+      "y": 179,
+      "y2": 498,
+      "x": 0,
+      "x2": 1275,
+      "color": "#4ade8030",
+      "card_id": "c_rubber_band",
+      "label": "\u00a71.2"
+    }
+  ],
+  "62": [
+    {
+      "y": 1155,
+      "y2": 1483,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_uniqueness",
+      "label": "\u00a72.8"
+    },
+    {
+      "y": 1201,
+      "y2": 1575,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_uniqueness",
+      "label": "\u00a72.8"
+    }
+  ],
+  "63": [
+    {
+      "y": 151,
+      "y2": 357,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_uniqueness",
+      "label": "\u00a72.8"
+    },
+    {
+      "y": 151,
+      "y2": 436,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_uniqueness",
+      "label": "\u00a72.8"
+    }
+  ],
+  "307": [
+    {
+      "y": 375,
+      "y2": 724,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_hertzian_green",
+      "label": "\u00a710.2"
+    },
+    {
+      "y": 437,
+      "y2": 754,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_hertzian_green",
+      "label": "\u00a710.2"
+    },
+    {
+      "y": 523,
+      "y2": 813,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_hertzian_green",
+      "label": "\u00a710.2"
+    }
+  ],
+  "310": [
+    {
+      "y": 855,
+      "y2": 1136,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_near_field",
+      "label": "\u00a710.2.2"
+    },
+    {
+      "y": 855,
+      "y2": 1211,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_near_field",
+      "label": "\u00a710.2.2"
+    },
+    {
+      "y": 1161,
+      "y2": 1482,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_near_field",
+      "label": "\u00a710.2.2"
+    },
+    {
+      "y": 743,
+      "y2": 925,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_short_antenna",
+      "label": "\u00a710.2"
+    }
+  ],
+  "311": [
+    {
+      "y": 184,
+      "y2": 287,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_near_field",
+      "label": "\u00a710.2.2"
+    },
+    {
+      "y": 237,
+      "y2": 519,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_near_field",
+      "label": "\u00a710.2.2"
+    },
+    {
+      "y": 321,
+      "y2": 646,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_near_field",
+      "label": "\u00a710.2.2"
+    },
+    {
+      "y": 331,
+      "y2": 646,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_near_field",
+      "label": "\u00a710.2.2"
+    }
+  ],
+  "275": [
+    {
+      "y": 266,
+      "y2": 558,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_duality",
+      "label": "\u00a79.2.7"
+    },
+    {
+      "y": 322,
+      "y2": 620,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_duality",
+      "label": "\u00a79.2.7"
+    },
+    {
+      "y": 354,
+      "y2": 620,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_duality",
+      "label": "\u00a79.2.7"
+    },
+    {
+      "y": 788,
+      "y2": 1091,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_duality",
+      "label": "\u00a79.2.7"
+    },
+    {
+      "y": 910,
+      "y2": 1322,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_duality",
+      "label": "\u00a79.2.7"
+    },
+    {
+      "y": 939,
+      "y2": 1322,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_duality",
+      "label": "\u00a79.2.7"
+    }
+  ],
+  "276": [
+    {
+      "y": 179,
+      "y2": 490,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_duality",
+      "label": "\u00a79.2.7"
+    },
+    {
+      "y": 208,
+      "y2": 565,
+      "x": 0,
+      "x2": 1275,
+      "color": "#22d3ee30",
+      "card_id": "c_duality",
+      "label": "\u00a79.2.7"
+    }
+  ],
+  "277": [
+    {
+      "y": 577,
+      "y2": 953,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_brewster",
+      "label": "\u00a79.2.5"
+    },
+    {
+      "y": 776,
+      "y2": 1075,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_brewster",
+      "label": "\u00a79.2.5"
+    },
+    {
+      "y": 1145,
+      "y2": 1575,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_brewster",
+      "label": "\u00a79.2.5"
+    }
+  ],
+  "347": [
+    {
+      "y": 955,
+      "y2": 1312,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_fresnel_zones",
+      "label": "\u00a711.1.4"
+    }
+  ],
+  "348": [
+    {
+      "y": 296,
+      "y2": 618,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_fresnel_zones",
+      "label": "\u00a711.1.4"
+    },
+    {
+      "y": 635,
+      "y2": 997,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_fresnel_zones",
+      "label": "\u00a711.1.4"
+    },
+    {
+      "y": 741,
+      "y2": 1085,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_fresnel_zones",
+      "label": "\u00a711.1.4"
+    },
+    {
+      "y": 813,
+      "y2": 1114,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_fresnel_zones",
+      "label": "\u00a711.1.4"
+    },
+    {
+      "y": 969,
+      "y2": 1229,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_fresnel_zones",
+      "label": "\u00a711.1.4"
+    }
+  ],
+  "231": [
+    {
+      "y": 512,
+      "y2": 804,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_thevenin_2x",
+      "label": "\u00a78.1"
+    },
+    {
+      "y": 894,
+      "y2": 1226,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_thevenin_2x",
+      "label": "\u00a78.1"
+    },
+    {
+      "y": 1054,
+      "y2": 1575,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_thevenin_2x",
+      "label": "\u00a78.1"
+    }
+  ],
+  "55": [
+    {
+      "y": 727,
+      "y2": 1077,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_equipartition",
+      "label": "\u00a72.7"
+    },
+    {
+      "y": 797,
+      "y2": 1137,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_equipartition",
+      "label": "\u00a72.7"
+    },
+    {
+      "y": 917,
+      "y2": 1279,
+      "x": 0,
+      "x2": 1275,
+      "color": "#fbbf2430",
+      "card_id": "c_equipartition",
+      "label": "\u00a72.7"
+    }
+  ]
+}

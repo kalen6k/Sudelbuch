@@ -1,0 +1,1275 @@
+[
+  {
+    "id": "four_miracles",
+    "ch": 1,
+    "ref": "\u00a71.1.1",
+    "tags": [
+      "historical"
+    ],
+    "territory": {
+      "pages": [
+        11
+      ]
+    },
+    "figures": [
+      "page-011.png"
+    ]
+  },
+  {
+    "id": "lorentz_force",
+    "ch": 1,
+    "ref": "(1.2.1)",
+    "tags": [
+      "equation",
+      "epistemology"
+    ],
+    "territory": {
+      "pages": [
+        15,
+        16
+      ]
+    },
+    "figures": [
+      "page-015.png"
+    ]
+  },
+  {
+    "id": "gauss_law",
+    "ch": 1,
+    "ref": "(1.3.1)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        17,
+        18
+      ]
+    },
+    "figures": [
+      "page-017.png"
+    ]
+  },
+  {
+    "id": "coulomb_field",
+    "ch": 1,
+    "ref": "(1.3.5)",
+    "tags": [
+      "equation",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        18
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "line_charge_field",
+    "ch": 1,
+    "ref": "(1.3.9)",
+    "tags": [
+      "equation",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        18,
+        19
+      ]
+    },
+    "figures": [
+      "page-018.png"
+    ]
+  },
+  {
+    "id": "potential_gradient",
+    "ch": 1,
+    "ref": "(1.3.10\u201311)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        19,
+        20
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "ampere_law_static",
+    "ch": 1,
+    "ref": "(1.4.1)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        21
+      ]
+    },
+    "figures": [
+      "page-021.png"
+    ]
+  },
+  {
+    "id": "wire_h_field",
+    "ch": 1,
+    "ref": "(1.4.3)",
+    "tags": [
+      "equation",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        21,
+        22
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "biot_savart",
+    "ch": 1,
+    "ref": "(1.4.6)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        22
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "maxwell_eqs",
+    "ch": 2,
+    "ref": "(2.1.5\u20138)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        24,
+        25
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "constitutive",
+    "ch": 2,
+    "ref": "(2.1.15\u201317)",
+    "tags": [
+      "equation",
+      "units"
+    ],
+    "territory": {
+      "pages": [
+        25
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "charge_conservation",
+    "ch": 2,
+    "ref": "(2.1.19)",
+    "tags": [
+      "equation",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        25,
+        26
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "wave_equation",
+    "ch": 2,
+    "ref": "(2.2.7, 2.2.11)",
+    "tags": [
+      "equation",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        27,
+        28
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "eta0_wave_relation",
+    "ch": 2,
+    "ref": "(2.2.18\u201319)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        29
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "wavenumber_relations",
+    "ch": 2,
+    "ref": "(2.3.3\u20137)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        30,
+        31
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "maxwell_phasor",
+    "ch": 2,
+    "ref": "(2.3.16\u201319)",
+    "tags": [
+      "equation",
+      "analogy"
+    ],
+    "territory": {
+      "pages": [
+        33
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "boundary_conditions",
+    "ch": 2,
+    "ref": "(2.6.4\u201317)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        49,
+        50,
+        51
+      ]
+    },
+    "figures": [
+      "page-050.png"
+    ]
+  },
+  {
+    "id": "poynting",
+    "ch": 2,
+    "ref": "(2.7.5\u201312)",
+    "tags": [
+      "equation",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        54,
+        55
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "complex_poynting",
+    "ch": 2,
+    "ref": "(2.7.17\u201318)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        56,
+        57
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "divergence_stokes",
+    "ch": 2,
+    "ref": "(2.4.6, 2.4.11)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        37,
+        38
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "polarization_D",
+    "ch": 2,
+    "ref": "(2.5.8\u201312)",
+    "tags": [
+      "equation",
+      "model"
+    ],
+    "territory": {
+      "pages": [
+        44,
+        45
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "magnetization_B",
+    "ch": 2,
+    "ref": "(2.5.14)",
+    "tags": [
+      "equation",
+      "model"
+    ],
+    "territory": {
+      "pages": [
+        46,
+        47
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "telegrapher_eqs",
+    "ch": 7,
+    "ref": "(7.1.10\u201311)",
+    "tags": [
+      "equation",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        188,
+        189
+      ]
+    },
+    "figures": [
+      "page-188.png"
+    ]
+  },
+  {
+    "id": "tem_general_solution",
+    "ch": 7,
+    "ref": "(7.1.16, 7.1.18)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        189,
+        190
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "z0_characteristic",
+    "ch": 7,
+    "ref": "(7.1.19)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        190
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "reflection_coeff",
+    "ch": 7,
+    "ref": "(7.2.7)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        201,
+        202
+      ]
+    },
+    "figures": [
+      "page-201.png"
+    ]
+  },
+  {
+    "id": "impedance_transform",
+    "ch": 7,
+    "ref": "(7.3.6)",
+    "tags": [
+      "equation",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        208,
+        209
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "tem_phasor",
+    "ch": 7,
+    "ref": "(7.1.28\u201330)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        191
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "resonant_freq",
+    "ch": 7,
+    "ref": "(7.4.4\u20135)",
+    "tags": [
+      "equation",
+      "boundary"
+    ],
+    "territory": {
+      "pages": [
+        214,
+        215
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "quality_factor",
+    "ch": 7,
+    "ref": "(7.4.28\u201331)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        216,
+        217
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "stored_energy",
+    "ch": 7,
+    "ref": "(7.1.22\u201324)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        190,
+        191
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "lumped_vs_distributed",
+    "ch": 8,
+    "ref": "(8.1.13)",
+    "tags": [
+      "equation",
+      "boundary",
+      "model"
+    ],
+    "territory": {
+      "pages": [
+        231,
+        232
+      ]
+    },
+    "figures": [
+      "page-231.png"
+    ]
+  },
+  {
+    "id": "thevenin_tem",
+    "ch": 8,
+    "ref": "(8.1.6)",
+    "tags": [
+      "equation",
+      "model"
+    ],
+    "territory": {
+      "pages": [
+        230
+      ]
+    },
+    "figures": [
+      "page-230.png"
+    ]
+  },
+  {
+    "id": "decompose_waves",
+    "ch": 8,
+    "ref": "(8.1.22\u201323)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        241
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "resistive_reflection",
+    "ch": 8,
+    "ref": "(8.1.14\u201315)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        232,
+        233
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "lossy_tem",
+    "ch": 8,
+    "ref": "(8.3.5\u20139)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        249,
+        250
+      ]
+    },
+    "figures": [
+      "page-249.png"
+    ]
+  },
+  {
+    "id": "standing_wave",
+    "ch": 9,
+    "ref": "(9.1.6\u20137)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        257,
+        258
+      ]
+    },
+    "figures": [
+      "page-257.png"
+    ]
+  },
+  {
+    "id": "fresnel_normal",
+    "ch": 9,
+    "ref": "(9.1.19\u201320)",
+    "tags": [
+      "equation",
+      "analogy"
+    ],
+    "territory": {
+      "pages": [
+        260
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "dispersion_relation",
+    "ch": 9,
+    "ref": "(9.2.6\u201310)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        263,
+        264
+      ]
+    },
+    "figures": [
+      "page-263.png"
+    ]
+  },
+  {
+    "id": "snell_law",
+    "ch": 9,
+    "ref": "(9.2.25\u201326)",
+    "tags": [
+      "equation",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        265,
+        266
+      ]
+    },
+    "figures": [
+      "page-265.png"
+    ]
+  },
+  {
+    "id": "fresnel_te",
+    "ch": 9,
+    "ref": "(9.2.28)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        266,
+        267
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "skin_depth",
+    "ch": 9,
+    "ref": "(9.2.47)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        273
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "loss_tangent",
+    "ch": 9,
+    "ref": "(9.2.31\u201335)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        271,
+        272
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "waveguide_cutoff",
+    "ch": 9,
+    "ref": "(9.3.4\u20136)",
+    "tags": [
+      "equation",
+      "boundary"
+    ],
+    "territory": {
+      "pages": [
+        277,
+        278
+      ]
+    },
+    "figures": [
+      "page-277.png"
+    ]
+  },
+  {
+    "id": "cavity_resonator",
+    "ch": 9,
+    "ref": "(9.4.3\u20134)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        283
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "poisson_integral",
+    "ch": 10,
+    "ref": "(10.1.12)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        303,
+        304
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "vector_potential",
+    "ch": 10,
+    "ref": "(10.1.17, 10.1.21)",
+    "tags": [
+      "equation",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        304,
+        305
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "hertzian_far_field",
+    "ch": 10,
+    "ref": "(10.2.8\u20139)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        309
+      ]
+    },
+    "figures": [
+      "page-309.png"
+    ]
+  },
+  {
+    "id": "dipole_power",
+    "ch": 10,
+    "ref": "(10.2.12\u201313)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        310
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "gain_directivity",
+    "ch": 10,
+    "ref": "(10.3.1\u20137)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        314,
+        315
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "gain_area",
+    "ch": 10,
+    "ref": "(10.3.24)",
+    "tags": [
+      "equation",
+      "analogy"
+    ],
+    "territory": {
+      "pages": [
+        320
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "friis_equation",
+    "ch": 10,
+    "ref": "(10.3.36)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        322
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "aperture_fourier",
+    "ch": 11,
+    "ref": "(11.1.10)",
+    "tags": [
+      "equation",
+      "analogy"
+    ],
+    "territory": {
+      "pages": [
+        341
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "sinc_pattern",
+    "ch": 11,
+    "ref": "(11.1.13\u201314)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        342
+      ]
+    },
+    "figures": [
+      "page-342.png"
+    ]
+  },
+  {
+    "id": "aperture_gain",
+    "ch": 11,
+    "ref": "(11.1.18)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        342,
+        343
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "circular_beamwidth",
+    "ch": 11,
+    "ref": "(11.1.17)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        342
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "halfwave_dipole",
+    "ch": 11,
+    "ref": "(11.2.2)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        355,
+        356
+      ]
+    },
+    "figures": [
+      "page-355.png"
+    ]
+  },
+  {
+    "id": "friis_aperture",
+    "ch": 11,
+    "ref": "(11.1.19)",
+    "tags": [
+      "equation"
+    ],
+    "territory": {
+      "pages": [
+        344
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_charge_conservation",
+    "ch": 1,
+    "ref": "\u00a71.1",
+    "tags": [
+      "epistemology",
+      "historical"
+    ],
+    "territory": {
+      "pages": [
+        14,
+        15
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_field_measurement",
+    "ch": 1,
+    "ref": "\u00a71.2",
+    "tags": [
+      "epistemology"
+    ],
+    "territory": {
+      "pages": [
+        15,
+        16
+      ]
+    },
+    "figures": [
+      "page-016.png"
+    ]
+  },
+  {
+    "id": "c_ampere_definition",
+    "ch": 1,
+    "ref": "\u00a71.1",
+    "tags": [
+      "units",
+      "historical",
+      "epistemology"
+    ],
+    "territory": {
+      "pages": [
+        14,
+        15,
+        25
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_maxwell_triumph",
+    "ch": 2,
+    "ref": "\u00a72.2",
+    "tags": [
+      "historical"
+    ],
+    "territory": {
+      "pages": [
+        26,
+        27
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_displacement_current",
+    "ch": 2,
+    "ref": "\u00a72.1",
+    "tags": [
+      "historical",
+      "derivation",
+      "epistemology"
+    ],
+    "territory": {
+      "pages": [
+        24,
+        25
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_rubber_band",
+    "ch": 1,
+    "ref": "\u00a71.2",
+    "tags": [
+      "model"
+    ],
+    "territory": {
+      "pages": [
+        16,
+        17
+      ]
+    },
+    "figures": [
+      "page-016.png"
+    ]
+  },
+  {
+    "id": "c_uniqueness",
+    "ch": 2,
+    "ref": "\u00a72.8",
+    "tags": [
+      "epistemology",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        62,
+        63
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_linearity",
+    "ch": 2,
+    "ref": "\u00a72.3",
+    "tags": [
+      "model",
+      "analogy"
+    ],
+    "territory": {
+      "pages": [
+        29,
+        30
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_z0_meaning",
+    "ch": 7,
+    "ref": "\u00a77.1",
+    "tags": [
+      "peculiarity",
+      "epistemology"
+    ],
+    "territory": {
+      "pages": [
+        189,
+        190
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_hertzian_green",
+    "ch": 10,
+    "ref": "\u00a710.2",
+    "tags": [
+      "analogy",
+      "model"
+    ],
+    "territory": {
+      "pages": [
+        307,
+        308
+      ]
+    },
+    "figures": [
+      "page-307.png"
+    ]
+  },
+  {
+    "id": "c_near_field",
+    "ch": 10,
+    "ref": "\u00a710.2.2",
+    "tags": [
+      "peculiarity"
+    ],
+    "territory": {
+      "pages": [
+        310,
+        311
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_short_antenna",
+    "ch": 10,
+    "ref": "\u00a710.2",
+    "tags": [
+      "peculiarity",
+      "boundary"
+    ],
+    "territory": {
+      "pages": [
+        310,
+        315
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_fourier_aperture",
+    "ch": 11,
+    "ref": "\u00a711.1",
+    "tags": [
+      "analogy"
+    ],
+    "territory": {
+      "pages": [
+        341,
+        342
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_duality",
+    "ch": 9,
+    "ref": "\u00a79.2.7",
+    "tags": [
+      "analogy"
+    ],
+    "territory": {
+      "pages": [
+        275,
+        276
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_brewster",
+    "ch": 9,
+    "ref": "\u00a79.2.5",
+    "tags": [
+      "peculiarity",
+      "model"
+    ],
+    "territory": {
+      "pages": [
+        276,
+        277
+      ]
+    },
+    "figures": [
+      "page-276.png"
+    ]
+  },
+  {
+    "id": "c_snell_phase",
+    "ch": 9,
+    "ref": "\u00a79.2",
+    "tags": [
+      "epistemology",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        263,
+        264,
+        265
+      ]
+    },
+    "figures": [
+      "page-264.png"
+    ]
+  },
+  {
+    "id": "c_fresnel_zones",
+    "ch": 11,
+    "ref": "\u00a711.1.4",
+    "tags": [
+      "peculiarity",
+      "model"
+    ],
+    "territory": {
+      "pages": [
+        347,
+        348
+      ]
+    },
+    "figures": [
+      "page-347.png"
+    ]
+  },
+  {
+    "id": "c_thevenin_2x",
+    "ch": 8,
+    "ref": "\u00a78.1",
+    "tags": [
+      "peculiarity",
+      "derivation"
+    ],
+    "territory": {
+      "pages": [
+        230,
+        231
+      ]
+    },
+    "figures": [
+      "page-230.png"
+    ]
+  },
+  {
+    "id": "c_equipartition",
+    "ch": 2,
+    "ref": "\u00a72.7",
+    "tags": [
+      "peculiarity"
+    ],
+    "territory": {
+      "pages": [
+        54,
+        55
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_waveguide_cutoff_why",
+    "ch": 9,
+    "ref": "\u00a79.3",
+    "tags": [
+      "peculiarity",
+      "boundary",
+      "model"
+    ],
+    "territory": {
+      "pages": [
+        277,
+        278,
+        279
+      ]
+    },
+    "figures": [
+      "page-278.png"
+    ]
+  },
+  {
+    "id": "c_impedance_universal",
+    "ch": 9,
+    "ref": "\u00a79.1\u20137.2",
+    "tags": [
+      "analogy"
+    ],
+    "territory": {
+      "pages": [
+        260,
+        201
+      ]
+    },
+    "figures": []
+  },
+  {
+    "id": "c_photon_wave",
+    "ch": 1,
+    "ref": "\u00a71.1",
+    "tags": [
+      "epistemology",
+      "boundary"
+    ],
+    "territory": {
+      "pages": [
+        14
+      ]
+    },
+    "figures": []
+  }
+]
